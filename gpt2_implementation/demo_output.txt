@@ -1,0 +1,14 @@
+Command:
+python gpt2_implementation/generate.py
+
+Actual successful output without a trained checkpoint:
+checkpoint not found; using an untrained model: ...\gpt2_implementation\tinygpt_checkpoint.pt
+Economics e
+ecceamysArn,vbfPDIIErkkovphohryulnmsv
+cDhIwdqti lkPkxI xyxA
+PygkII
+dtydgtEtA cyAxq ogIoiyftyIma I
+ncd bleytdd xdyyIEuIEyAyxd cdd,uAelAyrPbx,Eto.siEu
+
+The output is random-looking because no trained checkpoint exists. Running
+train.py creates tinygpt_checkpoint.pt and improves generation quality.

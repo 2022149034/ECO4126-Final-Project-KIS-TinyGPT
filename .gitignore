@@ -1,0 +1,45 @@
+# Python-generated files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.python-runtime/
+python-*.exe
+python-embed.zip
+python-install*.log
+
+# Local configuration and environment variables
+.env
+.env.*
+config.yaml
+kis_trading_system/config.yaml
+!config.example.yaml
+!kis_trading_system/config.example.yaml
+
+# Authentication tokens, credentials, and API-key files
+*.token
+token.json
+token_*.json
+access_token*
+api_key*
+apikey*
+credentials.json
+secrets.yaml
+secrets.yml
+*.pem
+*.key
+
+# Generated model checkpoints and training artifacts
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+runs/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

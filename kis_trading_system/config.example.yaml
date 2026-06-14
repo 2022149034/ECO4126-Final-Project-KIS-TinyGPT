@@ -1,0 +1,28 @@
+# Educational example only. Never put real secrets in a committed YAML file.
+# Real credentials are read from KIS_APP_KEY, KIS_APP_SECRET, and KIS_ACCOUNT_NO.
+app_key: ""
+app_secret: ""
+account_no: ""
+account_product_code: "01"
+base_url: "https://openapivts.koreainvestment.com:29443"
+
+# Safe defaults
+paper_trading: true
+enable_live_orders: false
+symbol: "005930"
+initial_cash: 1000000
+initial_position: 0
+initial_average_price: 0
+mock_current_price: 73500
+simulation_seed: 42
+
+# Strategy settings
+short_window: 5
+long_window: 20
+
+# Risk settings
+max_position_ratio: 0.20
+stop_loss_pct: 0.05
+take_profit_pct: 0.10
+max_daily_trades: 3
+

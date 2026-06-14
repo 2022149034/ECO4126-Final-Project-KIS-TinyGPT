@@ -1,0 +1,12 @@
+Command:
+python kis_trading_system/main.py
+
+Actual successful output:
+Current symbol: 005930
+Current price: 73,400 KRW
+Strategy signal: BUY
+Risk check: PASSED
+Order mode: SIMULATION
+Simulated order: BUY 1 share of 005930
+Final position: 1 share(s)
+Simulated cash: 926,600 KRW
